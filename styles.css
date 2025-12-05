@@ -1,0 +1,107 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  background: #0e373200;
+  box-sizing: border-box;
+  width: 100vw;
+  height: 100vh;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+}
+
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.timer-card {
+  background: #2d1746;
+  border-radius: 36px;
+  padding: 42px 52px 36px 52px;
+  box-shadow: 0 8px 32px rgba(44,20,70, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.timer-title {
+  color: #fafafc;
+  font-size: 1.35rem;
+  margin-bottom: 24px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+
+.timer-display {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.time-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 10px;
+}
+
+.time.digits {
+  font-size: 4.9rem;
+  color: #fff;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  min-width: 80px;
+  text-align: center;
+  line-height: 1.1;
+}
+
+.colon {
+  font-size: 4.8rem;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.label {
+  color: #fafafc;
+  margin-top: 8px;
+  font-size: 1rem;
+  letter-spacing: 0.01em;
+  font-weight: 400;
+}
+
+.timer-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 36px;
+  gap: 22px;
+}
+
+button {
+  border: none;
+  border-radius: 24px;
+  padding: 16px 48px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s;
+  outline: none;
+}
+
+.toggle {
+  background: #81e7ff;
+  color: #fff;
+  box-shadow: 0 5px 20px rgba(129,231,255,0.10);
+}
+.toggle:hover, .toggle:focus {
+  background: #24c3ed;
+}
+
+.reset {
+  background: #534156;
+  color: #fff;
+}
+.reset:hover, .reset:focus {
+  background: #35243b;
+}

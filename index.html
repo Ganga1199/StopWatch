@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Online Timer & Stopwatch</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="main-container">
+    <div class="timer-card">
+      <div class="timer-title">Stopwatch</div>
+      <div class="timer-display">
+        <div class="time-section">
+          <span class="time digits hour">00</span>
+          <span class="label">Hours</span>
+        </div>
+        <div class="colon">:</div>
+        <div class="time-section">
+          <span class="time digits min">00</span>
+          <span class="label">Minutes</span>
+        </div>
+        <div class="colon">:</div>
+        <div class="time-section">
+          <span class="time digits sec">00</span>
+          <span class="label">Seconds</span>
+        </div>
+        <div class="colon">:</div>
+        <div class="time-section">
+          <span class="time digits ms">00</span>
+          <span class="label">Milliseconds</span>
+        </div>
+      </div>
+      <div class="timer-buttons">
+        <button class="toggle">Start</button>
+        <button class="reset">Reset</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
